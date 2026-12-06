@@ -222,7 +222,7 @@ textarea{min-height:120px;resize:vertical}
  <div class="side">
   <h2>Parlons de votre projet</h2>
   <p>Décrivez votre besoin en quelques lignes : je réponds sous 48 h avec des questions précises, une estimation et un créneau d'appel de 20 minutes, gratuit et sans engagement.</p>
-  <p>E-mail : <a href="mailto:huwillien56@gmail.com">huwillien56@gmail.com</a></p>
+  <p>E-mail : <a href="mailto:contact@kodalio-studio.fr">contact@kodalio-studio.fr</a></p>
   <p style="font-size:14px">Paris · Aubervilliers · Île-de-France · à distance</p>
  </div>
  <form id="f" novalidate>
@@ -241,7 +241,7 @@ textarea{min-height:120px;resize:vertical}
 </style>
 <footer class="band ft"><div class="wrap">
  <div>© <span id="y"></span> Kodalio — Willien Hu, entrepreneur individuel.</div>
- <details><summary>Mentions légales</summary><p>Éditeur : Willien Hu, entrepreneur individuel (micro-entreprise). SIRET : en cours d'attribution. Contact : huwillien56@gmail.com. Hébergeur : à compléter lors de la mise en ligne. Données du formulaire : utilisées uniquement pour répondre à votre demande, jamais revendues ; vous pouvez demander leur suppression par e-mail.</p></details>
+ <details><summary>Mentions légales</summary><p>Éditeur : Willien Hu, entrepreneur individuel (micro-entreprise). SIRET : en cours d'attribution. Contact : contact@kodalio-studio.fr. Hébergeur : à compléter lors de la mise en ligne. Données du formulaire : utilisées uniquement pour répondre à votre demande, jamais revendues ; vous pouvez demander leur suppression par e-mail.</p></details>
 </div></footer>
 
 <script>
@@ -281,8 +281,8 @@ f.addEventListener('submit',ev=>{ev.preventDefault();
  const v=id=>document.getElementById(id).value.trim();
  if(!v('n')||!v('c')||!v('m')){ok.className='ok on';ok.textContent='Merci de remplir votre nom, un moyen de contact et votre besoin.';return}
  const body=`Nom : ${v('n')}\nEntreprise : ${v('e')}\nContact : ${v('c')}\nProjet : ${v('t')}\nBudget : ${v('b')}\n\n${v('m')}`;
- const href='mailto:huwillien56@gmail.com?subject='+encodeURIComponent('Demande de devis — '+v('t'))+'&body='+encodeURIComponent(body);
- ok.className='ok on';ok.innerHTML=`Votre demande est prête. <a href="${esc(href)}" style="color:#fff;font-weight:600">Ouvrir mon e-mail pour l'envoyer</a> ou écrivez directement à huwillien56@gmail.com.`;
+ const href='mailto:contact@kodalio-studio.fr?subject='+encodeURIComponent('Demande de devis — '+v('t'))+'&body='+encodeURIComponent(body);
+ ok.className='ok on';ok.innerHTML=`Votre demande est prête. <a href="${esc(href)}" style="color:#fff;font-weight:600">Ouvrir mon e-mail pour l'envoyer</a> ou écrivez directement à contact@kodalio-studio.fr.`;
 });
 }
 </script>
