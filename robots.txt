@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kodalio-studio.fr/sitemap.xml
